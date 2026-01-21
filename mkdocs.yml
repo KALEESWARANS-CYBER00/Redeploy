@@ -1,0 +1,31 @@
+site_name: Redeploy Documentation
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: deep purple
+    accent: cyan
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - Installation: installation.md
+      - Quickstart: quickstart.md
+  - Commands:
+      - setup: commands/setup.md
+      - deploy: commands/deploy.md
+      - list: commands/list.md
+      - remove: commands/remove.md
+  - CI/CD:
+      - GitHub Actions: ci-cd/github-actions.md
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
