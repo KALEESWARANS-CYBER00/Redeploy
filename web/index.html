@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redeploy — Automated GitOps Pipelines</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="bg-glow"></div>
+    
+    <nav>
+        <div class="logo">REDEPLOY</div>
+        <div class="nav-links">
+            <a href="#">Commands</a>
+            <a href="#">CI/CD</a>
+            <a href="https://github.com/your-username/redeploy">GitHub</a>
+            <a href="../docs/index.html" class="btn btn-outline" style="padding: 0.5rem 1.2rem; margin-top: -5px">Docs</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero animate">
+            <h1>Ship Code Everywhere.<br>Faster than ever.</h1>
+            <p>A cross-platform, provider-agnostic deployment engine. Register your build steps once, deploy with one command from local or CI.</p>
+            
+            <div class="cta-group">
+                <a href="#install" class="btn btn-primary">Get Started</a>
+                <a href="https://github.com/your-username/redeploy" class="btn btn-outline">View on GitHub</a>
+            </div>
+
+            <div class="terminal animate" style="animation-delay: 0.2s">
+                <div class="terminal-header">
+                    <div class="dot red"></div>
+                    <div class="dot yellow"></div>
+                    <div class="dot green"></div>
+                </div>
+                <div class="terminal-body" id="typewriter">
+                    <div class="command">$ pip install redeploy</div>
+                    <div class="command">$ redeploy deploy my-app</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="card">
+                <h3>Cross-Platform</h3>
+                <p>Native support for Windows, macOS, and Linux. No more shell compatibility nightmares.</p>
+            </div>
+            <div class="card">
+                <h3>GitOps Ready</h3>
+                <p>Deep Git integration ensures your remote and local environments are always in sync before deployment.</p>
+            </div>
+            <div class="card">
+                <h3>Provider Agnostic</h3>
+                <p>Deploy to Vercel, Netlify, Render, or your own VPS via SSH/Rsync. You control the pipe.</p>
+            </div>
+        </section>
+
+        <section id="install" class="hero animate" style="min-height: 50vh;">
+            <h2>Single Command Installation</h2>
+            <div class="terminal" style="margin-top: 2rem; max-width: 500px">
+                <div class="terminal-body">
+                    <span style="color: #fce091">pip install</span> redeploy
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Redeploy Engine. Built for high-performance engineering teams.</p>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
